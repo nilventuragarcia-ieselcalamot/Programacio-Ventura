@@ -1,4 +1,4 @@
-# Programacio-Nil-Ventura
+### Programacio-Nil-Ventura
 Projectes de l'assignatura de 1r batx -El Calamot- Nil Ventura García
 
 Nom - Nil
@@ -7,5 +7,5 @@ Classe - 1r C
 Modalitat - Tecnologic
 
 
-Presentació:
+## Presentació:
 Em dic Nil y magrada: el basket, els videojocs i la natura.

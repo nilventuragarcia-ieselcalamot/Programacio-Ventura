@@ -20,6 +20,10 @@ Projectes de l'assignatura de 1r batx :school\_satchel: -El Calamot- Nil Ventura
 
 Em dic Nil y magrada: el basket :basketball: , els videojocs :video\_game: i la natura :deciduous\_tree: .
 
+## Programes:
+
+1. Mastermind
+
 ![Foto calamot](https://elcalamot.com/wp-content/svg/logo.png)
 
 

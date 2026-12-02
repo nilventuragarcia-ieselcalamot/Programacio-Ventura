@@ -22,7 +22,7 @@ Em dic Nil y magrada: el basket :basketball: , els videojocs :video\_game: i la 
 
 ## Programes:
 
-1. Mastermind
+1. [Mastermind](https://github.com/nilventuragarcia-ieselcalamot/Programacio-Ventura/blob/main/practica%20final.py)
 
 ![Foto calamot](https://elcalamot.com/wp-content/svg/logo.png)
 

@@ -7,9 +7,9 @@ def anti_texto(mensaje):
 
 
 
-nom = input("Introdueix el teu nom: ")
-n_entrades = anti_texto("Introdueix el nombre d'entrades que vols comprar: ")
-preu_entrada = anti_texto("Introdueix el preu de l'entrada: ")
+nom = input("Nom: ")
+n_entrades = anti_texto("Quantes entrades vols? ")
+preu_entrada = anti_texto("Preu per entrada: ")
 fet = False
 while not fet:
     if n_entrades <= 0:
@@ -20,7 +20,7 @@ while not fet:
             print("El preu de l'entrada ha de ser positiu.")
             preu_entrada = anti_texto("Introdueix el preu de l'entrada: ")
         else:
-            if n_entrades > 5:
+            if n_entrades >= 4:
                 preu_total = (n_entrades * preu_entrada) - 5
                 fet = True
                 print("descompte de 5€ aplicat")
@@ -28,4 +28,4 @@ while not fet:
                 preu_total = n_entrades * preu_entrada
                 fet = True
                 print("No s'aplica cap descompte")
-print("Hola", nom, ", el preu total de les entrades és: ", preu_total, "€")
+print("Hola", nom, ", el total a pagar és: ", preu_total, "€")
